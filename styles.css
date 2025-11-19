@@ -1,0 +1,63 @@
+/* styles.css */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Estilos del Navbar */
+nav {
+    background-color: blue;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center; /* Centra los enlaces */
+    flex-wrap: wrap; /* Permite que se adapte a celulares */
+}
+
+nav a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: black;
+    font-size: 1.1em; /* Un ligero aumento de tamaño suave */
+}
+
+/* Estilos del Contenido */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center; /* Reemplaza a la etiqueta <center> */
+}
+
+h1 {
+    color: blue;
+}
+
+/* Estilos para Imágenes Responsivas */
+img {
+    max-width: 100%; /* La imagen nunca será más ancha que la pantalla */
+    height: auto;    /* Mantiene la proporción correcta */
+    margin: 10px 0;
+    border-radius: 8px; /* Bordes redondeados estéticos */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Estilos específicos para listas de contacto */
+.contacto-info p {
+    font-size: 1.2em;
+}
